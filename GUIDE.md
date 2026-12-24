@@ -1,6 +1,6 @@
 # 从安装到上台试讲
 
-[回到首页](README.md) · [打开互动案例](https://leix198706-bot.github.io/annual-review-studio/) · [浏览动效](https://leix198706-bot.github.io/annual-review-studio/gallery/#overview)
+[回到首页](README.md) · [十套风格](https://leix198706-bot.github.io/annual-review-studio/styles/) · [试放镜头与转场](https://leix198706-bot.github.io/annual-review-studio/effects/) · [编排规则](DESIGN.md) · [打开互动案例](https://leix198706-bot.github.io/annual-review-studio/) · [浏览动效](https://leix198706-bot.github.io/annual-review-studio/gallery/#overview)
 
 ### 1. 先试，再装
 

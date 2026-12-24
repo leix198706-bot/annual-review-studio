@@ -1,0 +1,262 @@
+{
+  "style": "深蓝水晶",
+  "decisions": [
+    {
+      "type": "cover",
+      "component": 7,
+      "layout": 25,
+      "camera": 6,
+      "transition": 3,
+      "strong": true,
+      "aux": 3,
+      "motion": [
+        3,
+        9,
+        12,
+        6,
+        9,
+        4,
+        3,
+        0
+      ],
+      "page": 1,
+      "visual": "微缩医院",
+      "composition": "左文右图",
+      "actions": [
+        "字距收拢",
+        "玻璃成型",
+        "路径蔓延",
+        "螺旋",
+        "元素悬浮",
+        "水面波纹",
+        "镜头穿越",
+        "点击翻页"
+      ]
+    },
+    {
+      "type": "kpi",
+      "component": 5,
+      "layout": 11,
+      "camera": 2,
+      "transition": 7,
+      "strong": false,
+      "aux": 2,
+      "motion": [
+        1,
+        9,
+        15,
+        2,
+        7,
+        4,
+        7,
+        0
+      ],
+      "page": 2,
+      "visual": "悬浮玻璃矩阵",
+      "composition": "一主多辅",
+      "actions": [
+        "逐行揭示",
+        "玻璃成型",
+        "动态重排",
+        "横移",
+        "局部拆解",
+        "水面波纹",
+        "景深移焦",
+        "点击翻页"
+      ]
+    },
+    {
+      "type": "process",
+      "component": 50,
+      "layout": 24,
+      "camera": 4,
+      "transition": 17,
+      "strong": false,
+      "aux": 6,
+      "motion": [
+        3,
+        9,
+        14,
+        4,
+        3,
+        4,
+        17,
+        4
+      ],
+      "page": 3,
+      "visual": "立体流程图",
+      "composition": "分支网络",
+      "actions": [
+        "字距收拢",
+        "玻璃成型",
+        "整体拆分",
+        "固定",
+        "边缘描光",
+        "水面波纹",
+        "定格切换",
+        "详情查看"
+      ]
+    },
+    {
+      "type": "product",
+      "component": 53,
+      "layout": 3,
+      "camera": 5,
+      "transition": 0,
+      "strong": true,
+      "aux": 1,
+      "motion": [
+        2,
+        9,
+        16,
+        5,
+        8,
+        4,
+        0,
+        4
+      ],
+      "page": 4,
+      "visual": "软件界面",
+      "composition": "主体悬浮",
+      "actions": [
+        "遮罩擦入",
+        "玻璃成型",
+        "前后替换",
+        "环绕",
+        "差值浮现",
+        "水面波纹",
+        "共享物体",
+        "详情查看"
+      ]
+    },
+    {
+      "type": "compare",
+      "component": 23,
+      "layout": 6,
+      "camera": 9,
+      "transition": 0,
+      "strong": true,
+      "aux": 3,
+      "motion": [
+        6,
+        9,
+        9,
+        9,
+        11,
+        4,
+        0,
+        5
+      ],
+      "page": 5,
+      "visual": "双轨时间轴",
+      "composition": "上下双轨",
+      "actions": [
+        "光线扫描",
+        "玻璃成型",
+        "时间压缩",
+        "俯视转平视",
+        "定格",
+        "水面波纹",
+        "共享物体",
+        "切换对照"
+      ]
+    },
+    {
+      "type": "story",
+      "component": 57,
+      "layout": 13,
+      "camera": 4,
+      "transition": 1,
+      "strong": false,
+      "aux": 3,
+      "motion": [
+        0,
+        9,
+        16,
+        4,
+        0,
+        4,
+        1,
+        0
+      ],
+      "page": 6,
+      "visual": "案例档案",
+      "composition": "悬浮矩阵",
+      "actions": [
+        "渐显上移",
+        "玻璃成型",
+        "前后替换",
+        "固定",
+        "局部放大",
+        "水面波纹",
+        "形态转换",
+        "点击翻页"
+      ]
+    },
+    {
+      "type": "process",
+      "component": 49,
+      "layout": 38,
+      "camera": 3,
+      "transition": 12,
+      "strong": false,
+      "aux": 6,
+      "motion": [
+        1,
+        9,
+        12,
+        3,
+        7,
+        4,
+        12,
+        0
+      ],
+      "page": 7,
+      "visual": "树状结构",
+      "composition": "空间展开",
+      "actions": [
+        "逐行揭示",
+        "玻璃成型",
+        "路径蔓延",
+        "升降",
+        "局部拆解",
+        "水面波纹",
+        "前景遮挡",
+        "点击翻页"
+      ]
+    },
+    {
+      "type": "goals",
+      "component": 61,
+      "layout": 20,
+      "camera": 1,
+      "transition": 13,
+      "strong": false,
+      "aux": 3,
+      "motion": [
+        6,
+        9,
+        12,
+        1,
+        5,
+        4,
+        13,
+        0
+      ],
+      "page": 8,
+      "visual": "战略道路",
+      "composition": "横向长卷",
+      "actions": [
+        "光线扫描",
+        "玻璃成型",
+        "路径蔓延",
+        "拉远",
+        "数字跃出",
+        "水面波纹",
+        "光幕扫过",
+        "点击翻页"
+      ]
+    }
+  ],
+  "warnings": []
+}

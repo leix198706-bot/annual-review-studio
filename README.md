@@ -2,7 +2,9 @@
 
 **给 AI 一份周报，或者先让它采访你。** 整理工作亮点、确定汇报顺序、预演和改页，最后得到可以用鼠标逐步讲解的离线网页和逐页讲稿。
 
-[看全部案例](https://leix198706-bot.github.io/annual-review-studio/) · [试讲智慧医院](https://leix198706-bot.github.io/annual-review-studio/showcase.html) · [浏览 65 款动效](https://leix198706-bot.github.io/annual-review-studio/gallery/#overview) · [使用说明](GUIDE.md) · [下载 Skill 安装包](https://github.com/leix198706-bot/annual-review-studio/releases/download/v1.0.0/annual-review-studio-v1.0.0.zip)
+[十套风格 · 80 页](https://leix198706-bot.github.io/annual-review-studio/styles/) · [65 款组件](https://leix198706-bot.github.io/annual-review-studio/gallery/#overview) · [镜头与转场试放](https://leix198706-bot.github.io/annual-review-studio/effects/) · [四库编排规范](DESIGN.md) · [设计工程源码](https://github.com/leix198706-bot/annual-review-studio/tree/design-resources)
+
+[看全部案例](https://leix198706-bot.github.io/annual-review-studio/) · [试讲智慧医院](https://leix198706-bot.github.io/annual-review-studio/showcase.html) · [使用说明](GUIDE.md) · [下载 Skill 安装包](https://github.com/leix198706-bot/annual-review-studio/releases/download/v1.0.0/annual-review-studio-v1.0.0.zip)
 
 ## 先试讲一分钟
 
@@ -26,6 +28,17 @@
 ```
 
 想省去逐步确认，可以附上材料，说「全权交给 AI」。[有周报、公司模板、要改某一页或安装失败时怎么办](GUIDE.md)
+
+## 风格、组件和特效
+
+| 资源 | 在线体验 | 下载或修改 |
+| --- | --- | --- |
+| 10 套风格，每套 8 页 | [按封面选一套试讲](https://leix198706-bot.github.io/annual-review-studio/styles/) | [离线 ZIP](https://github.com/leix198706-bot/annual-review-studio/releases/download/design-v1.0.0/styles-10.zip) · [可编辑源码](https://github.com/leix198706-bot/annual-review-studio/tree/design-resources/styles) |
+| 8 大类、18 组、65 款组件 | [查找组件或同组对比](https://leix198706-bot.github.io/annual-review-studio/gallery/#overview) | [离线 ZIP](https://github.com/leix198706-bot/annual-review-studio/releases/download/design-v1.0.0/components-65.zip) · [可编辑源码](https://github.com/leix198706-bot/annual-review-studio/tree/design-resources/components) |
+| 20 种镜头与 18 种转场 | [实时切换，复制修改要求](https://leix198706-bot.github.io/annual-review-studio/effects/) | [特效试放源码](https://github.com/leix198706-bot/annual-review-studio/blob/gh-pages/effects/index.html) |
+| 四库与编排规则 | [主辅搭配、30 个子风格、40 个布局、120 个动效参数](DESIGN.md) | [选型与编排代码](skills/annual-review-studio/scripts/director.cjs) |
+
+只做自己的报告，安装上面的 Skill 即可。需要自行改造样片时可以[下载整套设计工程](https://github.com/leix198706-bot/annual-review-studio/archive/refs/heads/design-resources.zip)。第 05 套乌镇实景照片保留各自许可，详见[原作者与图片出处](https://leix198706-bot.github.io/annual-review-studio/styles/credits.txt)。
 
 ## 选一个场景看效果
 

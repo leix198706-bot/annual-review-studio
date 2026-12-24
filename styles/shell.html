@@ -1,0 +1,24 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><title>##TITLE##</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>
+*{box-sizing:border-box}html,body{height:100%;padding:0;margin:0;overflow:hidden;background:#000106;color:#f6f9ff;font:16px/1.5 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;user-select:none}body{display:grid;place-items:center}
+main{position:relative;aspect-ratio:16/9;width:min(100vw,177.77778vh);overflow:hidden;isolation:isolate;touch-action:none}canvas{display:block;width:100%;height:100%}#lens{cursor:pointer}
+button{font:inherit;color:inherit;border:none;background:none;cursor:pointer;white-space:nowrap;padding:.42em .8em;border-radius:1.8em}button:hover,button:focus-visible{background:#c4e2ff27}button:focus-visible{outline:2px solid #a7ddff}button:disabled{opacity:.28;cursor:default}
+#hud{position:fixed;left:50%;bottom:max(2.3%,env(safe-area-inset-bottom));display:flex;align-items:center;gap:.16em;font-size:clamp(11px,1.1vw,16px);padding:.42em .6em;border-radius:4em;border:1px solid #ddeeff32;box-shadow:0 5px 40px #0007;background:#0b1324ec;backdrop-filter:blur(18px);transition:opacity .25s,transform .25s;opacity:0;transform:translate(-50%,12px);pointer-events:none}
+#hud.open,#hud:focus-within{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+output{color:#aac6e5;white-space:nowrap;font-variant-numeric:tabular-nums;padding:0 .5em}
+dialog{background:#070d19f8;color:inherit;max-height:94vh;width:min(93vw,1680px);max-width:96vw;border:1px solid #ffffff25;padding:clamp(15px,2vw,35px);border-radius:22px;overflow:auto;box-shadow:0 25px 100px #0009}dialog::backdrop{background:#000615d9;backdrop-filter:blur(16px)}dialog h2{font-size:clamp(16px,1.6vw,24px);margin:.1em 0 1.25em;font-weight:560;letter-spacing:.04em}dialog>button{float:right;padding:.3em .9em;background:#fff1;font-size:14px}
+#cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.6vw 1.25vw}#cards button{padding:0;text-align:left;border-radius:0;white-space:normal;align-self:start}#cards img{display:block;width:100%;aspect-ratio:16/9;margin-bottom:9px;outline:1px solid #ffffff24}#cards button:hover img,#cards button.sel img{outline:2px solid #ffc377}#cards span{display:block;font-size:clamp(12px,1vw,19px);font-weight:500}#cards b{font-weight:500;color:#8aabdf;margin-right:.72em}#info{width:min(720px,94vw);user-select:text}#info p{font-size:clamp(15px,1.45vw,21px);line-height:1.85;color:#d9e5f6}#info small{color:#acbed7;display:block;line-height:1.9;font-size:14px}#info hr{border:0;border-top:1px solid #fff2;margin:1.3em 0}
+#message{position:fixed;top:6%;left:50%;transform:translateX(-50%);background:#111d36ed;color:#f7fbff;border-radius:20px;padding:10px 24px;display:none;z-index:7}#message.visible{display:block}
+#atlas{display:none}.overview,.overview body{display:block;height:auto;min-height:100%;overflow:visible;background:#03060e}.overview main,.overview nav,.overview #hud{display:none}.overview #atlas{display:grid;gap:8px;grid-template-columns:1fr 1fr;padding:8px}.overview #atlas img{width:100%;display:block;aspect-ratio:16/9}.overview #atlas a{outline:1px solid #badcff20}
+@media(max-width:940px){#cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}#hud{bottom:2%}#hud button{padding:.43em .66em}}
+@media(max-width:430px){#hud button{padding:.44em .5em}}
+#info a{color:#bedaff}#info details{margin-top:1em}#info summary{cursor:pointer}#info{overflow-wrap:anywhere}@media(max-width:540px){#hud{width:98%;font-size:10px;justify-content:center}#hud button{padding:.5em .3em}output{padding:0 .2em}}</style></head><body>
+<main><canvas id="lens" role="img"></canvas></main>
+<nav id="hud" aria-label="放映控制"><button data-c="g" title="G">目录</button><button data-c="arrowleft" title="←">上一页</button><output aria-live="polite"></output><button data-c="arrowright" title="→">下一页</button><button data-c="r" title="R">重播</button><button data-c="h" title="H">讲稿</button><button data-c="f" title="F">全屏</button></nav>
+<dialog id="menu"><button>关闭</button><h2>##TITLE##　·　选择页面</h2><div id="cards"></div></dialog>
+<dialog id="info"><button>关闭</button><h2></h2><p></p><hr><small>单击画面或按空格推进至下一页，← 沿原镜头返回，数字 1–8 跳页。G 目录，R 重播本次运镜，H 讲稿，F 全屏，Esc 关闭弹窗。移动指针到下沿可唤出控制栏。</small><small>##NOTE##</small></dialog>
+<div role="status" id="message"></div><div id="atlas"></div>
+##THREE##
+<script>##CODE##</script></body></html>

@@ -1,0 +1,11 @@
+{
+  "name": "review-styles",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node sales/build.cjs && node sheets.cjs && node build.cjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}

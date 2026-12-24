@@ -1,0 +1,31 @@
+年度述职 · 十套离线放映版
+
+请完整解压，双击「00-打开这里.html」选择一份报告。点「逐页预览」可直接选页，放映中按 G 也能打开预览。报告文件夹内每份 HTML 也可以单独复制，使用桌面 Chrome、Edge 或 Safari 打开。网络不是放映条件。
+单击或空格前进，左方向键后退，1–8 直达页面，F 全屏，G 目录，R 重播，H 查看说明。01、03、08、10 中的三维页可拖动旋转，建议开启硬件加速。
+若聊天窗口预览无法运行脚本，请用桌面浏览器打开 HTML。F 键无法进入全屏时，可用浏览器菜单的全屏功能，Mac 可尝试 Control＋Command＋F，Windows 可用 F11。
+三维页位于 01、03、08 的第 3 页及 10 的第 2 页。支持 WebGL 的设备可以拖动模型，其他设备将显示对应的静态示意图。
+全部内容和指标是模拟案例。06 地图是视觉示意，09 为虚构部门汇报。除 05 实景外，画面采用生成素材和程序渲染。
+
+05 乌镇实景 / Wikimedia Commons
+照片用于示例展示，按版面缩放压缩并裁切。相应图片保留原授权。
+
+Night_in_Wuzhen_Xizha_(20171231174337).jpg  /  N509FZ  /  CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File%3ANight_in_Wuzhen_Xizha_%2820171231174337%29.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Canal_in_Wuzhen.JPG  /  韩笃一  /  CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File%3ACanal_in_Wuzhen.JPG
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Wuzhen_dyeing.jpg  /  Dishio（原页面推定）  /  CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File%3AWuzhen_dyeing.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Wuzhen_town_9.jpg  /  Nablazzz  /  CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File%3AWuzhen_town_9.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Wuzhen_evening_(48034000177).jpg  /  Christian Collins  /  CC BY-SA 2.0
+https://commons.wikimedia.org/wiki/File%3AWuzhen_evening_%2848034000177%29.jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+

@@ -1,0 +1,587 @@
+[
+  {
+    "id": 0,
+    "name": "巨型立体数字",
+    "group": "超级数字",
+    "groupCode": "D01",
+    "family": "核心数字",
+    "fn": "figure",
+    "sample": "交付周期 6–8 个月 → 3–4 个月，按区间中值估算缩短约 50%"
+  },
+  {
+    "id": 1,
+    "name": "粒子聚合数字",
+    "group": "超级数字",
+    "groupCode": "D01",
+    "family": "核心数字",
+    "fn": "swarm",
+    "sample": "交付周期 6–8 个月 → 3–4 个月，按区间中值估算缩短约 50%"
+  },
+  {
+    "id": 2,
+    "name": "机械翻牌数字",
+    "group": "超级数字",
+    "groupCode": "D01",
+    "family": "核心数字",
+    "fn": "reels",
+    "sample": "交付周期 6–8 个月 → 3–4 个月，按区间中值估算缩短约 50%"
+  },
+  {
+    "id": 3,
+    "name": "物体堆叠数字",
+    "group": "超级数字",
+    "groupCode": "D01",
+    "family": "核心数字",
+    "fn": "boxes",
+    "sample": "交付周期 6–8 个月 → 3–4 个月，按区间中值估算缩短约 50%"
+  },
+  {
+    "id": 4,
+    "name": "发布会拼贴",
+    "group": "多指标看板",
+    "groupCode": "D02",
+    "family": "数据统计",
+    "fn": "panels",
+    "sample": "10 个医院项目，已验收 6 个。需求 180 项，设计 150 项，优化 10 个模块，发布 15 版"
+  },
+  {
+    "id": 5,
+    "name": "悬浮玻璃矩阵",
+    "group": "多指标看板",
+    "groupCode": "D02",
+    "family": "数据统计",
+    "fn": "paneGrid",
+    "sample": "10 个医院项目，已验收 6 个。需求 180 项，设计 150 项，优化 10 个模块，发布 15 版"
+  },
+  {
+    "id": 6,
+    "name": "中心放射",
+    "group": "多指标看板",
+    "groupCode": "D02",
+    "family": "数据统计",
+    "fn": "radiate",
+    "sample": "10 个医院项目，已验收 6 个。需求 180 项，设计 150 项，优化 10 个模块，发布 15 版"
+  },
+  {
+    "id": 7,
+    "name": "微缩医院",
+    "group": "多指标看板",
+    "groupCode": "D02",
+    "family": "数据统计",
+    "fn": "campus",
+    "sample": "10 个医院项目，已验收 6 个。需求 180 项，设计 150 项，优化 10 个模块，发布 15 版"
+  },
+  {
+    "id": 8,
+    "name": "水晶光柱",
+    "group": "柱状对比",
+    "groupCode": "D03",
+    "family": "数据统计",
+    "fn": "crystals",
+    "sample": "四季销售额 500、700、800、1,200 万元，第四季度首次突破千万"
+  },
+  {
+    "id": 9,
+    "name": "陶瓷积木",
+    "group": "柱状对比",
+    "groupCode": "D03",
+    "family": "数据统计",
+    "fn": "porcelain",
+    "sample": "四季销售额 500、700、800、1,200 万元，第四季度首次突破千万"
+  },
+  {
+    "id": 10,
+    "name": "横向赛道",
+    "group": "柱状对比",
+    "groupCode": "D03",
+    "family": "数据统计",
+    "fn": "sprint",
+    "sample": "四季销售额 500、700、800、1,200 万元，第四季度首次突破千万"
+  },
+  {
+    "id": 11,
+    "name": "光纤环柱",
+    "group": "柱状对比",
+    "groupCode": "D03",
+    "family": "数据统计",
+    "fn": "orbitBars",
+    "sample": "四季销售额 500、700、800、1,200 万元，第四季度首次突破千万"
+  },
+  {
+    "id": 12,
+    "name": "立体建筑群",
+    "group": "柱状对比",
+    "groupCode": "D03",
+    "family": "数据统计",
+    "fn": "skyline",
+    "sample": "四季销售额 500、700、800、1,200 万元，第四季度首次突破千万"
+  },
+  {
+    "id": 13,
+    "name": "发光轨迹",
+    "group": "折线趋势",
+    "groupCode": "D04",
+    "family": "数据统计",
+    "fn": "tracePlot",
+    "sample": "月活用户从 10 万增至 100 万，双线版同时展示月度计划"
+  },
+  {
+    "id": 14,
+    "name": "数据山脉",
+    "group": "折线趋势",
+    "groupCode": "D04",
+    "family": "数据统计",
+    "fn": "rangeChart",
+    "sample": "月活用户从 10 万增至 100 万，双线版同时展示月度计划"
+  },
+  {
+    "id": 15,
+    "name": "丝带曲线",
+    "group": "折线趋势",
+    "groupCode": "D04",
+    "family": "数据统计",
+    "fn": "silk",
+    "sample": "月活用户从 10 万增至 100 万，双线版同时展示月度计划"
+  },
+  {
+    "id": 16,
+    "name": "双线追逐",
+    "group": "折线趋势",
+    "groupCode": "D04",
+    "family": "数据统计",
+    "fn": "duet",
+    "sample": "月活用户从 10 万增至 100 万，双线版同时展示月度计划"
+  },
+  {
+    "id": 17,
+    "name": "水晶圆环",
+    "group": "占比构成",
+    "groupCode": "D05",
+    "family": "数据统计",
+    "fn": "ratioRing",
+    "sample": "10 个项目中 6 个已验收，另有 4 个实施或试运行"
+  },
+  {
+    "id": 18,
+    "name": "扇形拆解",
+    "group": "占比构成",
+    "groupCode": "D05",
+    "family": "数据统计",
+    "fn": "splitDisc",
+    "sample": "10 个项目中 6 个已验收，另有 4 个实施或试运行"
+  },
+  {
+    "id": 19,
+    "name": "单元矩阵",
+    "group": "占比构成",
+    "groupCode": "D05",
+    "family": "数据统计",
+    "fn": "matrix",
+    "sample": "10 个项目中 6 个已验收，另有 4 个实施或试运行"
+  },
+  {
+    "id": 20,
+    "name": "超额突破环",
+    "group": "目标达成",
+    "groupCode": "D06",
+    "family": "数据统计",
+    "fn": "chrono",
+    "sample": "目标 3,000 万元，实际 3,200 万元，达成率 106.7%"
+  },
+  {
+    "id": 21,
+    "name": "目标突破线",
+    "group": "目标达成",
+    "groupCode": "D06",
+    "family": "数据统计",
+    "fn": "breach",
+    "sample": "目标 3,000 万元，实际 3,200 万元，达成率 106.7%"
+  },
+  {
+    "id": 22,
+    "name": "能量仪表盘",
+    "group": "目标达成",
+    "groupCode": "D06",
+    "family": "数据统计",
+    "fn": "dial",
+    "sample": "目标 3,000 万元，实际 3,200 万元，达成率 106.7%"
+  },
+  {
+    "id": 23,
+    "name": "双轨时间轴",
+    "group": "优化前后",
+    "groupCode": "D07",
+    "family": "对比分析",
+    "fn": "twoTracks",
+    "sample": "同样一批质检，耗时从 8 小时缩短至 3 小时"
+  },
+  {
+    "id": 24,
+    "name": "空间压缩",
+    "group": "优化前后",
+    "groupCode": "D07",
+    "family": "对比分析",
+    "fn": "compress",
+    "sample": "同样一批质检，耗时从 8 小时缩短至 3 小时"
+  },
+  {
+    "id": 25,
+    "name": "同屏对照",
+    "group": "优化前后",
+    "groupCode": "D07",
+    "family": "对比分析",
+    "fn": "splitClock",
+    "sample": "同样一批质检，耗时从 8 小时缩短至 3 小时"
+  },
+  {
+    "id": 26,
+    "name": "立体领奖台",
+    "group": "排名榜单",
+    "groupCode": "D08",
+    "family": "数据统计",
+    "fn": "awards",
+    "sample": "三支团队年度签约额分别为 98、83、67 万元"
+  },
+  {
+    "id": 27,
+    "name": "动态排名赛道",
+    "group": "排名榜单",
+    "groupCode": "D08",
+    "family": "数据统计",
+    "fn": "contest",
+    "sample": "三支团队年度签约额分别为 98、83、67 万元"
+  },
+  {
+    "id": 28,
+    "name": "悬浮阶梯",
+    "group": "排名榜单",
+    "groupCode": "D08",
+    "family": "数据统计",
+    "fn": "floating",
+    "sample": "三支团队年度签约额分别为 98、83、67 万元"
+  },
+  {
+    "id": 29,
+    "name": "透明玻璃漏斗",
+    "group": "转化漏斗",
+    "groupCode": "D09",
+    "family": "数据统计",
+    "fn": "funnel",
+    "sample": "线索、意向、试用、成交依次为 1,000、600、240、90 人"
+  },
+  {
+    "id": 30,
+    "name": "分层筛选平台",
+    "group": "转化漏斗",
+    "groupCode": "D09",
+    "family": "数据统计",
+    "fn": "sieve",
+    "sample": "线索、意向、试用、成交依次为 1,000、600、240、90 人"
+  },
+  {
+    "id": 31,
+    "name": "粒子分流通道",
+    "group": "转化漏斗",
+    "groupCode": "D09",
+    "family": "数据统计",
+    "fn": "divide",
+    "sample": "线索、意向、试用、成交依次为 1,000、600、240、90 人"
+  },
+  {
+    "id": 32,
+    "name": "悬浮积木增减",
+    "group": "瀑布增减",
+    "groupCode": "D10",
+    "family": "数据统计",
+    "fn": "falls",
+    "sample": "年初结余 160 万元，全年增减后结余 240 万元"
+  },
+  {
+    "id": 33,
+    "name": "搭建与拆除",
+    "group": "瀑布增减",
+    "groupCode": "D10",
+    "family": "数据统计",
+    "fn": "rebuild",
+    "sample": "年初结余 160 万元，全年增减后结余 240 万元"
+  },
+  {
+    "id": 34,
+    "name": "收支阶梯",
+    "group": "瀑布增减",
+    "groupCode": "D10",
+    "family": "数据统计",
+    "fn": "moneyRoad",
+    "sample": "年初结余 160 万元，全年增减后结余 240 万元"
+  },
+  {
+    "id": 35,
+    "name": "三维地球",
+    "group": "地理分布",
+    "groupCode": "D11",
+    "family": "空间展示",
+    "fn": "planet",
+    "sample": "北京、上海、深圳的模拟客户数分别为 48、32、20 家"
+  },
+  {
+    "id": 36,
+    "name": "城市微缩沙盘",
+    "group": "地理分布",
+    "groupCode": "D11",
+    "family": "空间展示",
+    "fn": "districts",
+    "sample": "北京、上海、深圳的模拟客户数分别为 48、32、20 家"
+  },
+  {
+    "id": 37,
+    "name": "平面发光地图",
+    "group": "地理分布",
+    "groupCode": "D11",
+    "family": "空间展示",
+    "fn": "flatmap",
+    "sample": "北京、上海、深圳的模拟客户数分别为 48、32、20 家"
+  },
+  {
+    "id": 38,
+    "name": "时间长廊",
+    "group": "项目进度",
+    "groupCode": "D12",
+    "family": "故事成果",
+    "fn": "gallery",
+    "sample": "四个项目依次于 3、6、9、12 月验收"
+  },
+  {
+    "id": 39,
+    "name": "立体里程碑道路",
+    "group": "项目进度",
+    "groupCode": "D12",
+    "family": "故事成果",
+    "fn": "avenue",
+    "sample": "四个项目依次于 3、6、9、12 月验收"
+  },
+  {
+    "id": 40,
+    "name": "多项目甘特图",
+    "group": "项目进度",
+    "groupCode": "D12",
+    "family": "故事成果",
+    "fn": "gantt",
+    "sample": "四个项目依次于 3、6、9、12 月验收"
+  },
+  {
+    "id": 41,
+    "name": "巨型数字海报",
+    "group": "数字特写",
+    "groupCode": "X01",
+    "family": "核心数字",
+    "fn": "typeClose",
+    "sample": "两个已验收项目的交付周期按区间中值估算缩短 50%"
+  },
+  {
+    "id": 42,
+    "name": "悬浮数字",
+    "group": "数字特写",
+    "groupCode": "X01",
+    "family": "核心数字",
+    "fn": "levitate",
+    "sample": "两个已验收项目的交付周期按区间中值估算缩短 50%"
+  },
+  {
+    "id": 43,
+    "name": "天平",
+    "group": "交互对照",
+    "groupCode": "X02",
+    "family": "对比分析",
+    "fn": "balance",
+    "sample": "质检 8 小时 → 3 小时，节省 5 小时"
+  },
+  {
+    "id": 44,
+    "name": "滑动对比",
+    "group": "交互对照",
+    "groupCode": "X02",
+    "family": "对比分析",
+    "fn": "slider",
+    "sample": "质检 8 小时 → 3 小时，节省 5 小时"
+  },
+  {
+    "id": 45,
+    "name": "空间距离",
+    "group": "交互对照",
+    "groupCode": "X02",
+    "family": "对比分析",
+    "fn": "distanceLab",
+    "sample": "质检 8 小时 → 3 小时，节省 5 小时"
+  },
+  {
+    "id": 46,
+    "name": "自动流水线",
+    "group": "流程关系",
+    "groupCode": "X03",
+    "family": "流程关系",
+    "fn": "delivery",
+    "sample": "报事报修从提交到验收的协作流程"
+  },
+  {
+    "id": 47,
+    "name": "联动齿轮组",
+    "group": "流程关系",
+    "groupCode": "X03",
+    "family": "流程关系",
+    "fn": "cogs",
+    "sample": "报事报修从提交到验收的协作流程"
+  },
+  {
+    "id": 48,
+    "name": "节点网络",
+    "group": "流程关系",
+    "groupCode": "X03",
+    "family": "流程关系",
+    "fn": "network",
+    "sample": "报事报修从提交到验收的协作流程"
+  },
+  {
+    "id": 49,
+    "name": "树状结构",
+    "group": "流程关系",
+    "groupCode": "X03",
+    "family": "流程关系",
+    "fn": "branches",
+    "sample": "报事报修从提交到验收的协作流程"
+  },
+  {
+    "id": 50,
+    "name": "立体流程图",
+    "group": "流程关系",
+    "groupCode": "X03",
+    "family": "流程关系",
+    "fn": "flowchart",
+    "sample": "报事报修从提交到验收的协作流程"
+  },
+  {
+    "id": 51,
+    "name": "产品三维模型",
+    "group": "产品展示",
+    "groupCode": "X04",
+    "family": "产品展示",
+    "fn": "device",
+    "sample": "智慧医院 · 巡检终端与后勤系统概念演示"
+  },
+  {
+    "id": 52,
+    "name": "爆炸拆解",
+    "group": "产品展示",
+    "groupCode": "X04",
+    "family": "产品展示",
+    "fn": "exploded",
+    "sample": "智慧医院 · 巡检终端与后勤系统概念演示"
+  },
+  {
+    "id": 53,
+    "name": "软件界面",
+    "group": "产品展示",
+    "groupCode": "X04",
+    "family": "产品展示",
+    "fn": "interfaceLab",
+    "sample": "智慧医院 · 巡检终端与后勤系统概念演示"
+  },
+  {
+    "id": 54,
+    "name": "设备样机",
+    "group": "产品展示",
+    "groupCode": "X04",
+    "family": "产品展示",
+    "fn": "mockup",
+    "sample": "智慧医院 · 巡检终端与后勤系统概念演示"
+  },
+  {
+    "id": 55,
+    "name": "结构剖面",
+    "group": "产品展示",
+    "groupCode": "X04",
+    "family": "产品展示",
+    "fn": "sectionView",
+    "sample": "智慧医院 · 巡检终端与后勤系统概念演示"
+  },
+  {
+    "id": 56,
+    "name": "项目照片墙",
+    "group": "故事成果",
+    "groupCode": "X05",
+    "family": "故事成果",
+    "fn": "photoWall",
+    "sample": "智慧医院 · 年度项目归档与团队协作，画面为模拟素材"
+  },
+  {
+    "id": 57,
+    "name": "案例档案",
+    "group": "故事成果",
+    "groupCode": "X05",
+    "family": "故事成果",
+    "fn": "caseFile",
+    "sample": "智慧医院 · 年度项目归档与团队协作，画面为模拟素材"
+  },
+  {
+    "id": 58,
+    "name": "翻页书",
+    "group": "故事成果",
+    "groupCode": "X05",
+    "family": "故事成果",
+    "fn": "book",
+    "sample": "智慧医院 · 年度项目归档与团队协作，画面为模拟素材"
+  },
+  {
+    "id": 59,
+    "name": "人物场景",
+    "group": "故事成果",
+    "groupCode": "X05",
+    "family": "故事成果",
+    "fn": "team",
+    "sample": "智慧医院 · 年度项目归档与团队协作，画面为模拟素材"
+  },
+  {
+    "id": 60,
+    "name": "目标阶梯",
+    "group": "规划展望",
+    "groupCode": "X06",
+    "family": "规划展望",
+    "fn": "futureSteps",
+    "sample": "下一年度计划示例，按季度展示目标与实施路径"
+  },
+  {
+    "id": 61,
+    "name": "战略道路",
+    "group": "规划展望",
+    "groupCode": "X06",
+    "family": "规划展望",
+    "fn": "futureRoad",
+    "sample": "下一年度计划示例，按季度展示目标与实施路径"
+  },
+  {
+    "id": 62,
+    "name": "并行轨道",
+    "group": "规划展望",
+    "groupCode": "X06",
+    "family": "规划展望",
+    "fn": "railway",
+    "sample": "下一年度计划示例，按季度展示目标与实施路径"
+  },
+  {
+    "id": 63,
+    "name": "年度里程碑",
+    "group": "规划展望",
+    "groupCode": "X06",
+    "family": "规划展望",
+    "fn": "futureMilestones",
+    "sample": "下一年度计划示例，按季度展示目标与实施路径"
+  },
+  {
+    "id": 64,
+    "name": "未来蓝图",
+    "group": "规划展望",
+    "groupCode": "X06",
+    "family": "规划展望",
+    "fn": "blueprint",
+    "sample": "下一年度计划示例，按季度展示目标与实施路径"
+  }
+]

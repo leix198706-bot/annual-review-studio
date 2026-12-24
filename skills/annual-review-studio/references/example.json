@@ -1,0 +1,62 @@
+{
+  "title": "试点服务复盘",
+  "role": "门店运营",
+  "mode": "auto",
+  "simulation": true,
+  "blockers": [],
+  "seconds": 90,
+  "style": "纯白极简",
+  "facts": {
+    "east": {
+      "value": 6
+    },
+    "west": {
+      "value": 4
+    },
+    "total": {
+      "op": "sum",
+      "args": [
+        "east",
+        "west"
+      ]
+    }
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "type": "cover",
+      "title": "试点服务复盘",
+      "tag": "年度回顾",
+      "notes": "今年先在两个片区开展试点，我负责梳理培训流程。",
+      "component": 42
+    },
+    {
+      "id": "p2",
+      "type": "bars",
+      "title": "两个片区合计 {{total}} 家门店",
+      "unit": "家",
+      "items": [
+        {
+          "label": "东区",
+          "value": "{{east}}"
+        },
+        {
+          "label": "西区",
+          "value": "{{west}}"
+        }
+      ],
+      "notes": "东区参加了 {{east}} 家，西区 {{west}} 家。这是试点范围，体验变化还要看回访。"
+    },
+    {
+      "id": "p3",
+      "type": "goals",
+      "title": "下一阶段回访",
+      "items": [
+        "观察使用",
+        "记录困难",
+        "调整流程"
+      ],
+      "notes": "下一阶段先观察使用，集中记录问题，月底再调整操作流程。"
+    }
+  ]
+}

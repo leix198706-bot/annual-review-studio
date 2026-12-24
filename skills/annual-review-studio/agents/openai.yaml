@@ -1,0 +1,4 @@
+interface:
+  display_name: "年终述职导演"
+  short_description: "从工作材料或简短采访到可离线演示的交互述职报告，支持预演与全权交给 AI"
+  default_prompt: "用 $annual-review-studio 帮我做一份年终述职报告。"

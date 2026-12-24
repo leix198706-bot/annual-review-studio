@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>述职放映</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#eff5ff;background:#090e19;font:15px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}button{background:#182437;border:1px solid #ffffff1d;border-radius:9px;color:inherit;padding:10px 18px;font:inherit;cursor:pointer}button:hover,button:focus-visible{border-color:#a7cbff;color:white}button:disabled{opacity:.4;cursor:default}.bright{background:#b6d9ff;color:#051427;font-weight:650}.bright:hover,.bright:focus-visible{background:#dff0ff;color:#031325}
+[hidden]{display:none!important}
+#board{width:93vw;max-width:1680px;margin:auto;padding:5vh 0 32px}header,footer,.actions,#bar,.caption{display:flex;align-items:center;justify-content:space-between;gap:12px}header,footer,.actions{flex-wrap:wrap}small,footer,.caption span{color:#9aaec6;font-size:14px}small{letter-spacing:.09em;color:#a5ccff}h1{font-size:clamp(26px,2.7vw,46px);letter-spacing:-.03em;line-height:1.28;margin:6px 0 1px;font-weight:650}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 18px;margin:4vh 0;padding:4vh 0;border-block:1px solid #ffffff20}
+.tile{border:0;display:block;min-width:0;text-align:left;background:none;padding:0;border-radius:0}
+.tile canvas{display:block;width:100%;border-radius:6px;outline:1px solid #ffffff18}
+.tile:hover canvas,.tile:focus-visible canvas{outline:2px solid #a7cbff}
+.caption{margin-top:13px;align-items:baseline;line-height:1.4;font-weight:530;font-size:clamp(14px,1.15vw,19px);justify-content:start;gap:9px}
+.caption span{white-space:nowrap;font-weight:450;font-variant-numeric:tabular-nums}.caption span:first-child{color:#9acaff}.caption span:last-child{margin-left:auto;font-size:12px}
+#stage{position:fixed;inset:0;background:black;display:grid;place-items:center;overflow:hidden}#lens{width:min(100vw,177.77778vh);aspect-ratio:16/9;cursor:pointer;touch-action:manipulation}
+#bar{position:fixed;bottom:10px;left:50%;transform:translateX(-50%);background:#101927f5;border-radius:14px;border:1px solid #ffffff26;padding:5px 10px;gap:4px;white-space:nowrap;font-size:14px;max-width:96vw;overflow:auto;transition:opacity .2s}
+#bar.fade:not(:hover):not(:focus-within){opacity:0;pointer-events:none}
+#bar button{padding:7px 10px;border:0;background:transparent}#bar button:hover{background:#ffffff1c}
+#pos{font-variant-numeric:tabular-nums;color:#bad6fc;padding:0 8px}
+dialog{border:1px solid #ffffff35;background:#111a29;color:#eaf1ff;max-width:min(94vw,740px);border-radius:16px;padding:28px}dialog::backdrop{background:#030710a8}dialog button{float:right}dialog p{white-space:pre-wrap;font-size:17px;line-height:1.9}
+@media(max-width:1050px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){#grid{grid-template-columns:1fr}.actions button{font-size:14px;padding:9px}#bar{font-size:12px;gap:0;padding:3px}#bar button{padding:6px}#pos{padding:0 5px}}
+</style>
+<section id="board" hidden><header><div><small id="summary"></small><h1></h1></div>
+<div class="actions"><button id="play">从头试讲</button><button class="bright" id="demo"></button></div></header><div id="grid"></div>
+<footer><span>点击任一页试讲，单击画面或按空格前进，← 返回，G 查看分镜，H 查看讲稿，F 全屏。</span><span id="foot"></span></footer></section>
+<section id="stage" hidden><canvas width="1920" height="1080" id="lens" role="img"></canvas>
+<div id="bar"><button id="home">分镜</button><button id="back">上一步</button><span id="pos"></span><button id="forward">下一步</button><button id="text">讲稿</button><button id="quality">标准</button><button id="full">全屏</button></div></section>
+<dialog id="speaker"><button id="close">关闭</button><h2></h2><p></p></dialog>
+<script>
+'use strict';
+const config=/*PLAN*/;
+const q=s=>document.getElementById(s), art=new Image(), uri="/*COVER*/";
+let quality=config.quality||'standard', painted=0;
+const ar=config.theme?.ratio||16/9;
+const render=((pages,coverArt)=>{
+/*SCENE*/
+return Object.assign(draw,{init:typeof loadArt==="function"?loadArt:null})
+})(config.pages,art);
+const {pages,preview,stops}=config, reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let index=0, from=0, age=0, duration=0, last=0, clock=0, clip=-1, hide=0, raf=0;
+const board=q('board'),stage=q('stage'),bar=q('bar'),screenCanvas=q('lens'),speaker=q('speaker');
+const two=n=>String(n).padStart(2,'0'), fmt=s=>two(Math.floor(s/60))+':'+two(s%60);
+document.title=(config.simulation?'模拟案例 · ':'')+config.title;
+document.querySelector('h1').textContent=config.title;
+q('summary').textContent=(config.simulation?'模拟案例　/　':'')+'全篇分镜　/　'+pages.length+' 页　/　'+fmt(config.seconds);
+q('foot').textContent=pages.length+' 页 · '+(stops.length-pages.length)+' 次页内操作 · '+(pages.length-1)+' 次翻页';
+q('demo').textContent='▶　动态预演　'+Math.round(config.runtime)+' 秒';
+function gallery(){
+ cancelAnimationFrame(raf);clip=-1;stage.hidden=true;board.hidden=false;
+ if(q('grid').children.length)return;
+ pages.forEach((p,i)=>{
+ const b=document.createElement('button'),mini=document.createElement('canvas'),caption=document.createElement('div');
+ b.className='tile';mini.width=832;mini.height=Math.round(832/ar);
+ render(mini,p.end,4,1);
+ caption.className='caption';
+ const tag=document.createElement('span'),duration=document.createElement('span');
+ tag.textContent=two(i+1);duration.textContent=fmt(p.seconds);
+ caption.append(tag,document.createTextNode(p.title),duration);
+ b.append(mini,caption);b.onclick=()=>goto(p.start,true);q('grid').append(b);
+ })
+}
+function hint(){
+ bar.classList.remove('fade');clearTimeout(hide);
+ if(clip<0)hide=setTimeout(()=>bar.classList.add('fade'),2000)
+}
+function goto(n,jump=false,seq=-1){
+ if(n<0||n>=stops.length)return;
+ const first=stage.hidden;stage.hidden=false;board.hidden=true;
+ from=jump?n:index;index=n;clip=seq;age=0;last=0;
+ duration=clip>=0?preview[clip].fade:jump?(n===0?stops[0].duration:0):Math.abs(n-from)===1?stops[Math.max(n,from)].duration:0;
+ const p=stops[n].page;
+ q('pos').textContent=(clip>=0?'预演 · ':'')+(p+1)+' / '+pages.length+(pages[p].start!==pages[p].end?' · '+(n-pages[p].start+1)+'/'+(pages[p].end-pages[p].start+1):'');
+ q('forward').textContent=clip>=0?'转为手动':index===stops.length-1?'重新放映':'下一步';
+ q('back').disabled=n===0;q('text').disabled=clip>=0;
+ screenCanvas.setAttribute('aria-label',pages[p].title);
+ hint();
+ cancelAnimationFrame(raf);raf=requestAnimationFrame(tick)
+}
+function tick(now){
+ const dt=last?Math.min(.2,(now-last)/1000):0;last=now;
+ if(!speaker.open){
+ clock+=dt;age+=dt;
+ const u=duration&&!reduced?Math.min(1,age/duration):1;
+ if(now-painted>(quality==='compat'?65:quality==='high'?15:30)||u<1||age<.04||age-duration<.14){
+ render(screenCanvas,from+(index-from)*u,clock,!index&&!from?u:1);painted=now
+}
+ if(clip>=0&&age>=duration+preview[clip].hold){
+   const next=clip+1;
+   if(next===preview.length){gallery();return}
+   goto(preview[next].stop,preview[next].fade===0,next);return
+ }}
+ if((!reduced&&(quality!=="compat"||age<duration+.16))||clip>=0)raf=requestAnimationFrame(tick)
+}
+function advance(){
+ if(clip>=0){goto(index,true);return}
+ else if(index===stops.length-1)goto(0,true);
+ else goto(index+1)
+}
+function full(){if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>{})}
+function notes(){
+ if(clip>=0)return;
+ const p=pages[stops[index].page];speaker.querySelector('h2').textContent=p.title;speaker.querySelector('p').textContent=p.notes;speaker.showModal()
+}
+q('home').onclick=gallery;q('play').onclick=()=>goto(0,true);q('demo').onclick=()=>goto(preview[0].stop,true,0);
+q('back').onclick=()=>goto(index-1);q('forward').onclick=advance;q('full').onclick=full;q('text').onclick=notes;
+q('close').onclick=()=>speaker.close();screenCanvas.onclick=advance;
+screenCanvas.oncontextmenu=e=>{e.preventDefault();goto(index-1)};
+document.addEventListener('click',e=>e.target.closest('button')?.blur());
+window.addEventListener('pointermove',e=>{if(!stage.hidden&&e.clientY>innerHeight*.78)hint()});
+document.addEventListener('visibilitychange',()=>last=0);
+window.addEventListener('keydown',e=>{
+ if(speaker.open||stage.hidden||e.altKey||e.metaKey||e.ctrlKey||e.repeat)return;
+ const key=e.key.toLowerCase();if(key===' '&&e.target.tagName==='BUTTON')return;
+ if(key===' '||key==='arrowright')advance();
+ else if(key==='arrowleft')goto(index-1);
+ else if(key==='g'||key==='escape')gallery();
+ else if(key==='h')notes();else if(key==='f')full();
+ else if(key==='r'){const n=index;index=Math.max(0,index-1);goto(n,false)}
+ else if(key==='home')goto(0,true);
+ else return;e.preventDefault()
+})
+function adjust(){
+ screenCanvas.width=quality==='high'?2560:quality==='compat'?1280:1920
+ screenCanvas.height=Math.round(screenCanvas.width/ar)
+ screenCanvas.style.width='min(100vw, '+ar*100+'vh)';screenCanvas.style.aspectRatio=String(ar)
+ q('quality').textContent=({high:'高画质',standard:'标准',compat:'兼容'})[quality]
+}
+q('quality').onclick=()=>{quality=({high:'standard',standard:'compat',compat:'high'})[quality];adjust();goto(index,true)}
+async function start(){
+ adjust();if(render.init)await render.init()
+ if(config.review)gallery();else goto(0,true)
+}
+window.addEventListener('unhandledrejection',()=>{q('summary').textContent='素材加载失败，请检查源文件';board.hidden=false})
+if(uri){art.onload=start;art.src=uri}else start()
+</script></html>
